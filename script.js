@@ -191,5 +191,3 @@ analyzeBtn.addEventListener('click', async () => {
 
 
 
-
-//const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyCHMoHN9Hp_RjJgqm0iU_qJeivIn2dcp5Q`;
