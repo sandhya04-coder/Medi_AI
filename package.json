@@ -1,0 +1,22 @@
+{
+  "name": "medi_ai",
+  "version": "1.0.0",
+  "description": "MediExplain - client-side PDF+OCR extraction, server-side AI (Gemini)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
+
+
+

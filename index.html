@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MediExplain - AI Medical Buddy</title>
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- PDF.js + worker -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+  <script>
+    // Set worker to avoid warnings
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.worker.min.js';
+  </script>
+
+  <!-- Tesseract OCR -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4.0.2/dist/tesseract.min.js"></script>
+</head>
+<body>
+
+  <header class="app-header">
+    <img src="henry_about_me.jpg" alt="Henry" class="henry"/>
+    <div>
+      <h1>🩺 MediExplain</h1>
+      <p>Your friendly medical report buddy</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Upload -->
+    <section class="upload-section">
+      <label for="file-input">📄 Upload your lab report (PDF or Image):</label>
+      <input type="file" id="file-input" accept=".pdf,image/*">
+      <button id="analyze-btn">Analyze</button>
+      <div id="status" class="status">Waiting for upload…</div>
+    </section>
+
+    <!-- Extracted Text -->
+    <section class="text-display">
+      <h2>📋 Extracted Report</h2>
+      <div id="report-text" class="comic-box">[Your report text will appear here]</div>
+    </section>
+
+    <!-- AI Explanation -->
+    <section class="explanation-section">
+      <h2>🤖 AI Buddy Says:</h2>
+      <div class="buddy-row">
+        <img src="henry_about_me.jpg" alt="AI Buddy" class="buddy-avatar">
+        <div id="ai-explanation" class="speech-bubble">[Explanation will appear here]</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footnote">
+    <small>Educational info only. Not a substitute for professional medical advice.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
