@@ -189,5 +189,3 @@ analyzeBtn.addEventListener('click', async () => {
   }
 });
 
-
-
